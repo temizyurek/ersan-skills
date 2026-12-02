@@ -1,0 +1,8 @@
+{
+  "name": "all-ersan-skills",
+  "description": "Skills for learning a framework while you build a small app with it.",
+  "skills": [
+    "./skills/ersan-learn-framework-with-docs",
+    "./skills/ersan-learn-framework-with-template"
+  ]
+}

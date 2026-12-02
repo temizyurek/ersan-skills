@@ -1,6 +1,6 @@
 ---
 name: ersan-learn-framework-with-template
-description: Learn a framework by rebuilding a real template from scratch, one small step at a time.
+description: Learn a framework by rebuilding a template, step by step.
 argument-hint: "[just press Enter, or add a template link]"
 disable-model-invocation: true
 ---

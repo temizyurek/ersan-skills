@@ -1,6 +1,6 @@
 ---
 name: ersan-learn-framework-with-docs
-description: Learn a framework from its official docs, page by page, with a small app and a quiz after every page.
+description: Learn a framework from its docs, page by page, with quizzes.
 argument-hint: "[just press Enter, or add a docs link]"
 disable-model-invocation: true
 ---

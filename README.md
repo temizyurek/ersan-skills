@@ -38,7 +38,7 @@ Claude picks apart an existing template and rebuilds it with you from an empty f
 
 ## Install
 
-You need [Claude Code](https://code.claude.com/docs) and [Node.js](https://nodejs.org) 22.20 or later.
+You need [Claude Code](https://code.claude.com/docs), [Git](https://git-scm.com) and [Node.js](https://nodejs.org) 22.20 or later.
 
 **Choose from a menu:**
 
@@ -46,7 +46,10 @@ You need [Claude Code](https://code.claude.com/docs) and [Node.js](https://nodej
 npx skills add temizyurek/ersan-skills
 ```
 
-If the installer asks which agents to install to, choose Claude Code. These skills are written for it.
+1. If `npx` asks to install the `skills` package, type `y`. That's the installer.
+2. Move with the arrow keys and press Space to select skills. To select everything, choose **All Ersan Skills**. Press Enter to confirm.
+3. If it asks which agents to install to, choose Claude Code. These skills are written for it.
+4. Choose whether to install for this project or globally.
 
 **Install one skill:**
 
