@@ -124,3 +124,7 @@ npx skills remove ersan-learn-framework-with-docs
 ```
 
 Start a new Claude Code session after installing, updating or removing a skill.
+
+## License
+
+[MIT](LICENSE)
